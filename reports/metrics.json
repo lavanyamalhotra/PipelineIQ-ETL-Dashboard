@@ -1,0 +1,12 @@
+{
+  "records": 5000,
+  "rejected": 0,
+  "pipelines": 10,
+  "status": {
+    "success": 4844,
+    "failed": 150,
+    "skipped": 6
+  },
+  "mean_duration_s": 1148.4992,
+  "rows_processed": 968623550
+}

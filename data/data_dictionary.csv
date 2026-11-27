@@ -1,0 +1,9 @@
+column_name,data_type,sample_value_1,sample_value_2,sample_value_3,nullable,description_fill_in
+run_id,string,RUN00001,RUN00002,RUN00003,No,Unique execution log identifier
+dag_id,string,dag_10,dag_9,dag_3,No,Source pipeline identifier
+task_id,string,task_3,task_4,task_4,No,Source task identifier
+start_time,datetime,2024-01-01 00:00:00,2024-01-01 01:00:00,2024-01-01 02:00:00,No,Execution start timestamp (timezone unspecified)
+duration_s,integer,421,1287,875,No,Execution duration in seconds
+rows_processed,integer,264564,365314,52325,No,Reported processed row count
+errors_count,integer,0,0,0,No,Reported row-level errors; independent of execution status
+status,string,success,success,success,No,"Execution outcome: success, failed or skipped"

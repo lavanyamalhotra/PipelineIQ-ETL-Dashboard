@@ -1,0 +1,11 @@
+# Submission checklist — Project 70
+- Working source code (include hidden .streamlit folder and corrected requirements.txt).
+- Project report (minimum 8 pages).
+- Completed synopsis; fill mentor name if known.
+- EDA script and at least three charts.
+- Cleaned data/dataset.csv and data/data_dictionary.csv.
+- Review dataset licence, programme AI rules and ethical statements; sign declaration personally.
+- Record 1–2 minute demo or arrange live expo demo.
+- Confirm whether 5,000 or 10,000 logs are expected; supplied prompt conflicts.
+- Confirm LMS upload formats. Do not include passwords, virtual environments, caches or database volumes.
+- Keep the AI assistance disclosure.

@@ -1,0 +1,9 @@
+column_name,data_type,sample_value_1,sample_value_2,sample_value_3,nullable,description_fill_in
+run_id,object/numeric,RUN00001,RUN00002,RUN00003,No,run_id — [Learner to fill in description]
+dag_id,object/numeric,dag_10,dag_9,dag_3,No,dag_id — [Learner to fill in description]
+task_id,object/numeric,task_3,task_4,task_4,No,task_id — [Learner to fill in description]
+start_time,object/numeric,2024-01-01 00:00:00,2024-01-01 01:00:00,2024-01-01 02:00:00,No,start_time — [Learner to fill in description]
+duration_s,object/numeric,421,1287,875,No,duration_s — [Learner to fill in description]
+rows_processed,object/numeric,264564,365314,52325,No,rows_processed — [Learner to fill in description]
+errors_count,object/numeric,0,0,0,No,errors_count — [Learner to fill in description]
+status,object/numeric,success,success,success,No,status — [Learner to fill in description]

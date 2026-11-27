@@ -1,0 +1,1 @@
+digraph G { rankdir=LR; node [fontname=Arial shape=box]; Source [label="CSV / API source"]; Process [shape=ellipse label="0: PipelineIQ ETL\nand monitoring"]; User [label="Data operator"]; Source -> Process [label="Execution records"]; User -> Process [label="Run / filter request"]; Process -> User [label="Metrics / audit / alerts"]; }

@@ -1,0 +1,1 @@
+digraph G { rankdir=LR; graph [bgcolor=white]; node [shape=box style="rounded,filled" fillcolor="#e8eef6" fontname=Arial]; CSV -> Airflow; API -> Airflow; Airflow -> Pandas -> PostgreSQL -> Streamlit -> Operator; PostgreSQL -> Audit; }
